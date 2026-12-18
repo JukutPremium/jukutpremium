@@ -107,9 +107,9 @@ I'm **I Gede Shaka Pratama**, a Web Developer based in Badung, Bali, Indonesia. 
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
+| *MCTube Studio* | *Turn your Minecraft skin to live character and you can control like Live2D* | `----` | [Under Development](#)|
 | *Wuffy* | *A bot that shows which music bots are free to use.* | `JavaScript` `discord.js` `PostgreSql` | [Live](https://top.gg/bot/1500363237676285952) · [Private Repo](#) |
 | *Luma Kuma* | *Photobooth web based* | `----` | [Live](https://lumakuma.vercel.app/) · [Repo](#) |
-| *----* | *----* | `----` | [Live](#) · [Private Repo](#) |
 
 More on my [portfolio](https://shakapratama.vercel.app/works).
 
