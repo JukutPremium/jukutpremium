@@ -1,0 +1,76 @@
+{
+  "handle": "JukutPremium",
+  "display": [
+    "JUKUT",
+    "PREMIUM"
+  ],
+  "name": "Shaka Pratama",
+  "headline": "Web Developer & UI/UX Designer",
+  "role": "Web Developer & UI/UX Designer",
+  "tagline": "I build fast, careful interfaces for the web and design the screens people actually use.",
+  "about": "I’m a university student who builds for the web and designs the interfaces that go with it. I care about clear layout, quick pages and the small details that make a product feel considered.",
+  "focus": [
+    "Web development",
+    "UI/UX design"
+  ],
+  "availability": "Open to opportunities",
+  "email": "biz.shakapratama@gmail.com",
+  "marquee": [
+    "Web Development",
+    "UI/UX Design",
+    "Front-end",
+    "Interaction",
+    "Design Systems"
+  ],
+  "cta": [
+    "Let’s work",
+    "together"
+  ],
+  "skills": {
+    "main": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "PHP",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Python",
+      "MySQL"
+    ],
+    "tools": [
+      "Figma",
+      "Git",
+      "GitHub",
+      "VS Code"
+    ]
+  },
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shakapratama/",
+      "handle": "shakapratama"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/igedeshakapratama_/",
+      "handle": "@igedeshakapratama_"
+    }
+  ],
+  "projects": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [],
+    "note": "Lists your most recently pushed public, non-fork repositories automatically. Add names to exclude to hide one; add entries to projects[] to feature one by hand."
+  },
+  "now": "Building a Next.js portfolio and learning how to make interfaces feel considered.",
+  "experience": [],
+  "education": [],
+  "certifications": [],
+  "oss": {
+    "exclude": []
+  }
+}
